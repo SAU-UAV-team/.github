@@ -22,17 +22,17 @@
 | [@asdsdasd83yr724g](https://github.com/asdsdasd83yr724g) | Yifan Jia |[amscnet](https://github.com/SAU-UAV-team/amscnet) ✅ |  |  |
 
 ### Class of 2025
-| ID | Name | Work_01 | Work_02 | Work_03 | SAU_Cerebrum@14周 |
+| ID | Name | Work_01 | Work_02 | Work_03 | SAU_Cerebrum@15周 |
 | --- | ----------- | --- | --- | --- | --- |
 | [@potato-ding](https://github.com/potato-ding) | Yi Ding | [EfficientGeo](https://github.com/SAU-UAV-team/repvit-uav) ✅ |  |  |  |
 | [@lz921339](https://github.com/lz921339) | Jiajian Ling |  |  |  | 未提交 ⚠️ |
 | [@ShiYu0](https://github.com/ShiYu0) | Haiyin Liu |  |  |  | 已完成 ✅ |
-| [@Kidr1cE](https://github.com/Kidr1cE) | Zisheng Kang | [FWPGeo](https://github.com/SAU-UAV-team/FWPGeo) ⚠️ |  |  | 已完成 ✅ |
+| [@Kidr1cE](https://github.com/Kidr1cE) | Zisheng Kang | [FWPGeo](https://github.com/SAU-UAV-team/FWPGeo) ⚠️ |  |  | 提交缺笔记 ⚠️ |
 | [@tan1369](https://github.com/tan1369) | Qi Xu |  |  |  | 已完成 ✅ |
 | [@KiraKira76](https://github.com/KiraKira76) | Liming Wei |  |  |  |  |
 
 ### Class of 2026
-| ID | Name | Work_01 | Work_02 | Work_03 | SAU_Cerebrum@14周 |
+| ID | Name | Work_01 | Work_02 | Work_03 | SAU_Cerebrum@15周 |
 | --- | ----------- | --- | --- | --- | --- |
 | [@xqs-git](https://github.com/xqs-git) | Qisheng Xu |  |  |  | 已完成 ✅ |
 | [@Ksx2004](https://github.com/Ksx2004) | Shengxi Kang |  |  |  | 未提交 ⚠️ |
